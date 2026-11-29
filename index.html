@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreshBite | Smart Food Ordering</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <a href="#home" class="logo">🍔 FreshBite</a>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#cart">Cart</a>
+        <a href="#tracking">Track Order</a>
+        <a href="#history">History</a>
+    </nav>
+
+    <a href="#cart" class="cart-link">
+        🛒 Cart <span id="cart-count">0</span>
+    </a>
+</header>
+
+<section id="home" class="hero">
+    <div class="hero-content">
+        <p class="tagline">FRESH FOOD · HAPPY MOMENTS</p>
+        <h1>Delicious Food,<br>
+            <span>Delivered Fresh!</span>
+        </h1>
+        <p>Discover your favourite meals and order them easily from FreshBite.</p>
+        <a href="#menu" class="main-btn">Explore Menu →</a>
+    </div>
+
+    <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800"
+             alt="Delicious pizza">
+    </div>
+</section>
+
+<section id="menu" class="section">
+    <h2>Explore Our Menu</h2>
+    <p class="subtitle">Choose your favourite food</p>
+
+    <input type="text" id="search"
+           placeholder="🔍 Search for food...">
+
+    <div class="categories">
+        <button class="category active" data-category="All">All</button>
+        <button class="category" data-category="Pizza">🍕 Pizza</button>
+        <button class="category" data-category="Burger">🍔 Burger</button>
+        <button class="category" data-category="Biryani">🍛 Biryani</button>
+        <button class="category" data-category="Dessert">🍰 Dessert</button>
+        <button class="category" data-category="Drinks">🥤 Drinks</button>
+    </div>
+
+    <div class="food-container" id="food-container"></div>
+</section>
+
+<section id="cart" class="section cart-section">
+    <h2>🛒 Your Shopping Cart</h2>
+
+    <div id="cart-items"></div>
+
+    <div class="bill">
+        <p>Subtotal: <strong id="subtotal">₹0</strong></p>
+        <p>Delivery Fee: <strong id="delivery">₹0</strong></p>
+        <h3>Total: <strong id="total">₹0</strong></h3>
+
+        <button class="main-btn" onclick="placeOrder()">
+            Place Order →
+        </button>
+    </div>
+</section>
+
+<section id="tracking" class="section tracking-section">
+    <h2>🚚 Order Tracking</h2>
+    <p class="subtitle">Follow your latest order progress</p>
+
+    <div id="tracking-info">
+        <p>No order placed yet.</p>
+    </div>
+</section>
+
+<section id="history" class="section">
+    <h2>📋 Order History</h2>
+    <div id="order-history">
+        <p>No previous orders.</p>
+    </div>
+</section>
+
+<footer>
+    <h2>🍔 FreshBite</h2>
+    <p>Fresh Food. Fast Service. Happy Customers.</p>
+    <p>© 2026 FreshBite | Web Technology Capstone Project</p>
+    <small>Student demonstration website. No real payments or deliveries.</small>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
